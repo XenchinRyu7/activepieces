@@ -111,7 +111,7 @@ export const chatAction = createAction({
       body['format'] = 'json';
     }
 
-    const response = await httpClient.sendRequest<any>({
+    const response = await httpClient.sendRequest<unknown>({
       method: HttpMethod.POST,
       url: `${baseUrl}/api/chat`,
       headers,
