@@ -25,12 +25,12 @@ export const chatAction = createAction({
         }
         try {
           const headers: Record<string, string> = {};
-          if (auth.token) {
-            headers['Authorization'] = `Bearer ${auth.token}`;
+          if (auth.props.token) {
+            headers['Authorization'] = `Bearer ${auth.props.token}`;
           }
           const response = await httpClient.sendRequest<{ models: { name: string }[] }>({
             method: HttpMethod.GET,
-            url: `${auth.baseUrl}/api/tags`,
+            url: `${auth.props.baseUrl}/api/tags`,
             headers,
           });
           return {
@@ -73,7 +73,7 @@ export const chatAction = createAction({
     }),
   },
   async run(context) {
-    const { baseUrl, token } = context.auth;
+    const { baseUrl, token } = context.auth.props;
     const { model, prompt, systemPrompt, temperature, jsonMode } = context.propsValue;
 
     const messages = [];
