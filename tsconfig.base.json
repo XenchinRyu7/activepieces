@@ -925,6 +925,9 @@
       "@activepieces/piece-okta": [
         "packages/pieces/community/okta/src/index.ts"
       ],
+      "@activepieces/piece-ollama": [
+        "packages/pieces/community/ollama/src/index.ts"
+      ],
       "@activepieces/piece-omnisend": [
         "packages/pieces/community/omnisend/src/index.ts"
       ],

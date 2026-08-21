@@ -86,6 +86,10 @@ export function isCustomPiece(platformId: string | undefined, piece: PieceMetada
 }
 
 export function isSupportedRelease(release: string | undefined, piece: { minimumSupportedRelease?: string, maximumSupportedRelease?: string }): boolean {
+    const isDev = system.get(AppSystemProp.ENVIRONMENT) === 'dev'
+    if (isDev) {
+        return true
+    }
     if (isNil(release) || !semVer.valid(release)) {
         return true
     }

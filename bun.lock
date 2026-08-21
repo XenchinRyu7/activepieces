@@ -162,7 +162,7 @@
     },
     "packages/core/shared": {
       "name": "@activepieces/shared",
-      "version": "0.138.1",
+      "version": "0.139.0",
       "dependencies": {
         "@activepieces/core-execution": "workspace:*",
         "@activepieces/core-formula": "workspace:*",
@@ -213,7 +213,7 @@
     },
     "packages/pieces/common": {
       "name": "@activepieces/pieces-common",
-      "version": "0.12.8",
+      "version": "0.12.9",
       "dependencies": {
         "@activepieces/core-utils": "workspace:*",
         "@activepieces/pieces-framework": "workspace:*",
@@ -6378,6 +6378,19 @@
         "tslib": "2.6.2",
       },
     },
+    "packages/pieces/community/ollama": {
+      "name": "@activepieces/piece-ollama",
+      "version": "0.0.1",
+      "dependencies": {
+        "@activepieces/core-piece-types": "workspace:*",
+        "@activepieces/core-utils": "workspace:*",
+        "@activepieces/pieces-common": "workspace:*",
+        "@activepieces/pieces-framework": "workspace:*",
+      },
+      "devDependencies": {
+        "tslib": "2.6.2",
+      },
+    },
     "packages/pieces/community/omni-co": {
       "name": "@activepieces/piece-omni-co",
       "version": "0.1.7",
@@ -11992,6 +12005,8 @@
     "@activepieces/piece-odoo": ["@activepieces/piece-odoo@workspace:packages/pieces/community/odoo"],
 
     "@activepieces/piece-okta": ["@activepieces/piece-okta@workspace:packages/pieces/community/okta"],
+
+    "@activepieces/piece-ollama": ["@activepieces/piece-ollama@workspace:packages/pieces/community/ollama"],
 
     "@activepieces/piece-omni-co": ["@activepieces/piece-omni-co@workspace:packages/pieces/community/omni-co"],
 
